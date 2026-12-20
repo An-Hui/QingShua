@@ -1,0 +1,4 @@
+/* QingShua application icon resource.
+   ID 1 is the default icon Explorer uses for QingShua.exe; gui.c also loads
+   the same resource for the main window (big / small title-bar and taskbar). */
+1 ICON "assets/icon/QingShua.ico"
